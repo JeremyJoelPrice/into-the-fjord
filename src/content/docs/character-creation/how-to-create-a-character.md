@@ -81,7 +81,7 @@ Choose one of the following options:
 - Write any [Skill](/rules/skills) on your character sheet with a +2 bonus
 - A companion: a raven, a thrall (servant), etc.
 - 2 random
-  [Galdr staves](/character-creation/gear-tables#specialist--cultural-items)
+  [Galdr staves](/character-creation/gear-tables#culturalspecialist-items)
 - Able to [prophesy](/rules/magic/seiðr#prophecy) the future
 
 ## 7. Twist of Fate (Optional)
