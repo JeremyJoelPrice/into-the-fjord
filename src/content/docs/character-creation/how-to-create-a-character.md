@@ -90,28 +90,28 @@ If your highest Ability score is 10 or less, you may roll 1d10 on the table
 below.  
 Otherwise, roll 1d20.
 
-|     | Twists of Fate                                                                  |
-| --- | ------------------------------------------------------------------------------- |
-| 1   | you gain or improve a [Skill](/rules/skills) of your choice                     |
-| 2   | you can breathe underwater & talk to fish                                       |
-| 3   | your famous ancestor gives you a great reputation                               |
-| 4   | you have an intelligent raven                                                   |
-| 5   | you are immune to cold                                                          |
-| 6   | you are immune to poison & ageing                                               |
-| 7   | you have an Elf ancestor, and can communicate with plants & animals             |
-| 8   | you have a Dwarf ancestor, and can echolocate by the sounds of tools            |
-| 9   | your weapon is Dwarf-made; when thrown it strikes true and returns to your hand |
-| 10  | you are fated to never die until Ragnarök (can still be beheaded)               |
-| 11  | animals hate you                                                                |
-| 12  | you're an exile with a poor reputation                                          |
-| 13  | you're a werewolf                                                               |
-| 14  | you're in bad debt to someone powerful                                          |
-| 15  | you have a hunchback where mushrooms grow                                       |
-| 16  | you have a large crab claw for a hand (works like a shield, but people hate it) |
-| 17  | you have bark-like skin (brittle, flammable & ugly)                             |
-| 18  | you are illiterate & unable to learn a second language                          |
-| 19  | your clan has chosen you as the next human sacrifice                            |
-| 20  | a Valkyrie has marked you for a glorious death, and is actively pursuing you    |
+|     | Twists of Fate                                                                                         |
+| --- | ------------------------------------------------------------------------------------------------------ |
+| 1   | you gain or improve a [Skill](/rules/skills) of your choice                                            |
+| 2   | you can breathe underwater & talk to fish                                                              |
+| 3   | your famous ancestor gives you a great reputation                                                      |
+| 4   | you have an intelligent raven                                                                          |
+| 5   | you are immune to cold                                                                                 |
+| 6   | you are immune to poison & ageing                                                                      |
+| 7   | you have an Elf ancestor, and can communicate with plants & animals                                    |
+| 8   | you have a Dwarf ancestor, and can echolocate by the sounds of tools                                   |
+| 9   | your weapon is Dwarf-made; when thrown it strikes true and returns to your hand                        |
+| 10  | you are fated to never die until Ragnarök (can still be beheaded)                                      |
+| 11  | animals hate you                                                                                       |
+| 12  | you're an exile with a poor reputation                                                                 |
+| 13  | you're a werewolf                                                                                      |
+| 14  | you're in bad debt to someone powerful                                                                 |
+| 15  | you have a hunchback where mushrooms grow (incurable [flesh-sickness](/rules/disease/#flesh-sickness)) |
+| 16  | you have a large crab claw for a hand (works like a shield, but people hate it)                        |
+| 17  | you have bark-like skin (brittle, flammable & ugly)                                                    |
+| 18  | you are illiterate & unable to learn a second language                                                 |
+| 19  | your clan has chosen you as the next human sacrifice                                                   |
+| 20  | a Valkyrie has marked you for a glorious death, and is actively pursuing you                           |
 
 ## 8. Finishing Touches (Optional)
 
