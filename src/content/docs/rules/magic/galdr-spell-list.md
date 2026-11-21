@@ -26,7 +26,7 @@ Roll 2d6, taking one die as the 10s column.
 | 36  | Reach                | Choose a target with nothing between you: touch it as if there’s no distance. Ends when you touch something else.                                        |
 | 41  | Rot                  | Curse a plant to become spiked, venomous, autonomous, and carnivorous.                                                                                   |
 | 42  | Secret Sight         | Choose a target you can locate; you see through their eyes instead of your own for as long as you chant.                                                 |
-| 43  | Serpent Spit         | A serpent emerges from a victim’s mouth: they are no longer poisoned, and this _friendly_ serpent's bite transmits the same poison.                      |
+| 43  | Serpent Spit         | A serpent emerges from a victim’s mouth: they are no longer poisoned, and this friendly serpent's bite transmits the same poison.                        |
 | 44  | Shoot                | A bow you can see shoots a magical arrow in whatever direction it’s pointing. The arrow drags the target along until it hits a flat surface, pinning it. |
 | 45  | Shriek               | Shatters glass, damages walls/doors, and stuns anyone who fails a Might roll.                                                                            |
 | 46  | Snuff                | Extinguish all nearby fires. Huge ones might be tricky.                                                                                                  |
