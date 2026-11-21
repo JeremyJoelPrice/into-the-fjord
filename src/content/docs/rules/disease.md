@@ -4,8 +4,8 @@ title: Disease
 
 You catch diseases by failing a [Might](/rules/ability-scores/) roll after:
 
-- a diseased creature attacks
-- exopsure infected places, insects, or ingesting spoiled food
+- a diseased creature attacks you
+- exopsure to infected places, insects, or ingesting spoiled food
 - springing a trap designed to infect you
 
 In this martial society, disease means you're weak & unimportant.  
@@ -20,6 +20,13 @@ This has social advantages:
 Each day when you wake, roll d6 and suffer the corresponding effect.  
 You'll recover naturally, but it's quicker using the listed cure or a skilled
 herablist.
+
+| d4  | random disease |
+| :-: | -------------- |
+| 1   | bone-sickness  |
+| 2   | blood-sickness |
+| 3   | mind-sickness  |
+| 4   | flesh-sickness |
 
 ### Bone-sickness
 
@@ -70,3 +77,5 @@ _A lump grows on your back._
 4. Lump sprouts a softly glowing mushroom
 5. Lump shrinks, freeing a gear slot
 6. Disease ends, lump shrivels away for good
+
+_Gear in an affected slot is lost within the lump._
