@@ -68,9 +68,9 @@ Every character begins with a **torch** & **3 trail rations**.
 
 Skills are chosen from the [Skill List](/rules/skills#skill-list).
 
-- Gain a +2 bonus against any skill; your specialty
-- Gain a +1 bonus against 2 other skills; you know the basics
-- Gain a +0 bonus against 3 other skills; you have a passing familiarity
+- Gain a +2 bonus against any skill
+- Gain a +1 bonus against 2 other skills
+- Gain a +0 bonus against 3 other skills
 
 Your bonus for every other skill is -1.
 

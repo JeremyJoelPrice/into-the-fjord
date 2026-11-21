@@ -23,10 +23,7 @@ title: Skills
 | Sailing             | control a ship during battles & dangerous voyages                                        |
 | Wandering           | travel well and provide for yourself in the wilderness                                   |
 
-## Advice for The Guide: Beyond Skills
-
-Here is the full range of bonuses for Skill Rolls,  
-with adjectives in case they help you choose one when needed.
+## Bonus
 
 | bonus | success | quality  |
 | :---: | :-----: | :------: |
@@ -38,10 +35,14 @@ with adjectives in case they help you choose one when needed.
 |  -2   |   28%   |   Poor   |
 |  -3   |   17%   | Terrible |
 
+Skills start at -1 be default (see [Character Creation](/character-creation/how-to-create-a-character#5-skills))
+
+## Advice for The Guide: Beyond Skills
+
 You can use this roll in two much broader ways,  
 effectively making it a universal roll for anything.
 
-1. You can create on-the-fly stats for anything:
+1. You can create on-the-fly stats:
 
 - A ship may have **Great** speed, but a hull in **Poor** condition
 - A horse may be in **Good** health and have a **Superb** temperament
@@ -50,3 +51,6 @@ effectively making it a universal roll for anything.
 
 - You want to forage here? There's a **Good** chance you'll find something
 - That plan sounds too risky, it has a **Mediocre** chance of succeeding
+
+The bonuses above are labelled with adjectives  
+in case they help you choose one when needed.
