@@ -8,8 +8,7 @@ You catch diseases by failing a [Might](/rules/ability-scores/) roll after:
 - exopsure to infected places, insects, or ingesting spoiled food
 - springing a trap designed to infect you
 
-In this martial society, disease means you're weak & unimportant.  
-This has social advantages:
+In this martial society, disease means you're weak & unimportant:
 
 - secrets are carelessly spoken aloud in front of you
 - able to slip into restricted places
@@ -23,10 +22,10 @@ herablist.
 
 | d4  | random disease |
 | :-: | -------------- |
-| 1   | bone-sickness  |
-| 2   | blood-sickness |
-| 3   | mind-sickness  |
-| 4   | flesh-sickness |
+|  1  | bone-sickness  |
+|  2  | blood-sickness |
+|  3  | mind-sickness  |
+|  4  | flesh-sickness |
 
 ### Bone-sickness
 
@@ -57,7 +56,7 @@ herablist.
 **Cure**: Rub freshly pressed berries in your ears  
 **Effects** (d6):
 
-1. Reduce total Will by d4
+1. Reduce total Will by d6
 2. Require a stick to walk
 3. Blue eyelids
 4. Swollen neck
