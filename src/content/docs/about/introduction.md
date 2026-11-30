@@ -2,32 +2,27 @@
 title: Introduction
 ---
 
-You are a **Viking** with ambitions,  
-in a chaotic world that won't allow you a peaceful life.
+A dark folkloric fantasy inspired by the landscapes,  
+literature & mythology of medieval Scandinavia & Iceland.
 
-Through courage & cunning you can acheive glory.
+Through courage, creativity & cunning you can acheive much:
 
-Glory might mean:
-
-- Form alliances & raise a heathen army to siege & conquer
-- Deepen your connection to your spirit animal, take on its traits and manifest
-  it in battle
-- Learn the secrets of the dwarves, craft items and imbue them with power
-- Use herbalism to unlock your primal power, go beyond human limits, and survive
-  the impossible
-- Shout reality to submission through Galdr magic
-- Explore prophecy, necromancy, and illusion through Seiðr magic
-- Take on new abilities & challenges as a mutant, a werewolf, or a draugr - a
-  blessing or a curse?
-- Tame & train animals, befriend nature spirits & trolls, and become one with
-  the wild
-- Anything else you may set your heart on...
+- Fight the monsters and chaotic magics of the [Jötnar](/setting/norse-religion)
+- Raise a Great Heathen Army to conquer and claim a land
+- Connect to your spirit animal, manifest it in battle, adopt its traits
+- Shout reality into submission with [Galdr magic](/rules/magic/galdr)
+- Speak prophecies, raise the dead, and cast/break curses with
+  [Seiðr magic](/rules/magic/seiðr)
+- Transform into a werewolf, a draugr, or some kind of mutant - a blessing or a
+  curse?
+- Befriend trolls, tame mythical beasts, and become one with the wild
+- Anything else you desire...
 
 ---
 
 **Into the Fjord** is played with:
 
-- ✏️ 📄 pencils & paper
+- ✏️ 📄 pencil & paper
 - 🎲 standard RPG dice (d4, d6, d8, d10, d12, & d20)
 
-ð = th in "<u>th</u>e"
+ð = th as in "<u>th</u>e"
