@@ -73,7 +73,7 @@ Feeble but loyal thrall (5 gear slots)
 Suggested Gift: Great (+2) at Mercantile
 
 - common clothes (_weightless_)
-- galdr staff with a [random spell](/rules/magic/galdr-spell-list)
+- galdr staff with a [random spell](/rules/magic/galdr#spell-list)
 - lens
 - pack mule
 - scales & weights

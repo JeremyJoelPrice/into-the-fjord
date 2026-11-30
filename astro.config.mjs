@@ -112,10 +112,6 @@ export default defineConfig({
 							label: "Magic",
 							items: [
 								{
-									label: "Galdr Spell List",
-									slug: "rules/magic/galdr-spell-list"
-								},
-								{
 									label: "Galdr",
 									slug: "rules/magic/galdr"
 								},

@@ -479,7 +479,7 @@ export const backgrounds = [
 export const d6Weapons = ["cudgel", "seax", "staff", "bow"];
 
 export const twists = [
-	"you know a random [Galdr Spell](/rules/magic/galdr-spell-list/)",
+	"you know a random [Galdr Spell](/rules/magic/galdr#spell-list)",
 	"you can breathe underwater & talk to fish",
 	"your famous ancestor gives you a great reputation",
 	"you have an intelligent animal companion",
