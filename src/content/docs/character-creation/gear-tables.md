@@ -67,7 +67,7 @@ title: Gear Tables
 | Crucifix Necklace, Wooden | _weightless_                                              | 2                                           |
 | Edda of Kennings          | floors Poetry at Good (+1)                                | 30                                          |
 | Fine Tools                | _weightless_<br />For jewelery & lockpicking              | 100                                         |
-| Galdr Staff               | lets you cast a [spell](/rules/magic/galdr#spell-list)    | 80 (random spell) <br /> 200 (chosen spell) |
+| Galdr Scroll              | lets you cast a [spell](/rules/magic/galdr#spell-list)    | 80 (random spell) <br /> 200 (chosen spell) |
 | Hand Drum                 | for dancing                                               | 3                                           |
 | Hornpipe                  | for popular tunes                                         | 3                                           |
 | Hourglass                 |                                                           | 120                                         |

@@ -408,7 +408,7 @@ export const backgrounds = [
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
-			"galdr staff with a random spell",
+			"galdr scroll of a [random spell](/rules/magic/galdr#spell-list)",
 			"lens",
 			"pack mule",
 			"scales & weights",

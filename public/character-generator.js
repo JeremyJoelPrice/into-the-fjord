@@ -108,9 +108,9 @@ class CharacterGenerator extends HTMLElement {
 				case "prophecy":
 					return "prophecy";
 				case "staves":
-					return `staff of ${chooseFrom(
+					return `scroll of ${chooseFrom(
 						galdrSpells
-					)} & staff of ${chooseFrom(galdrSpells)}`;
+					)} & scroll of ${chooseFrom(galdrSpells)}`;
 			}
 		};
 
