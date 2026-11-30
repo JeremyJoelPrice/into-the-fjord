@@ -486,7 +486,7 @@ export const twists = [
 	"you are immune to cold",
 	"you are immune to poison & ageing",
 	"you can cheat death once, thanks to protection runes tattooed on your head",
-	"god's favour: whichever god you worship will reward to your sacrifices",
+	"god's favour: whichever god you worship will reward your sacrifices",
 	"your weapon is Dwarf-made; when thrown it strikes true and returns to your hand",
 	"you are fated to never die until Ragnarök (can still be beheaded)",
 	"animals hate you",

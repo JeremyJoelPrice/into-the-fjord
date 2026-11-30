@@ -101,7 +101,7 @@ Otherwise, roll 1d20.
 |  5 | you are immune to cold                                                          |
 |  6 | you are immune to poison & ageing                                               |
 |  7 | you can cheat death once, thanks to protection runes tattooed on your head      |
-|  8 | god's favour: whichever god you worship will reward to your sacrifices          |
+|  8 | god's favour: whichever god you worship will reward your sacrifices             |
 |  9 | your weapon is Dwarf-made; when thrown it strikes true and returns to your hand |
 | 10 | you are fated to never die until Ragnarök (can still be beheaded)               |
 | 11 | animals hate you                                                                |
