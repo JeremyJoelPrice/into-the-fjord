@@ -40,5 +40,5 @@ Roll 2d6, taking one die as the 10s column.
 | 62  | Thor’s Threnody      | Sacrificing a goat changes the weather.                                                                                                                  |
 | 63  | Transform            | Willing target becomes an inanimate object until you release them.                                                                                       |
 | 64  | Tremor               | Ground feels unsteady all around you.                                                                                                                    |
-| 65  | Unbreakable Object   | Prevents a target object from breaking during next use.                                                                                                  |
+| 65  | Unbreakable Object   | Prevents an object from breaking during next use.                                                                                                        |
 | 66  | Upgrowth             | Target plant undergoes explosive growth, turning giant and dominating its surroundings.                                                                  |
