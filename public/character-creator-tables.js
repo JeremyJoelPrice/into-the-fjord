@@ -45,16 +45,10 @@ export const maleNames = [
 ];
 
 export const skills = [
-	"Acrobatics",
 	"Animal Kinship",
-	"Diplomacy",
-	"Dwarf-craft",
+	"Engineering",
 	"Herbalism",
 	"Hunting",
-	"Language & Literacy",
-	"Lockpicking",
-	"Merchant",
-	"Poetry & Music",
 	"Sailing",
 	"Wandering"
 ];
@@ -327,7 +321,7 @@ export const characterisation = {
 export const backgrounds = [
 	{
 		name: "Drengr",
-		gift: "Great (+2) at Poetry & Music",
+		gift: "a Bear spirit animal for strength & fury",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
@@ -340,7 +334,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Exile",
-		gift: "Great (+2) at Wandering",
+		gift: "+2 bonus to Animal Kinship",
 		reputation: "Poor (-1)",
 		gear: [
 			"ragged clothes (weightless)",
@@ -352,7 +346,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Herbalist",
-		gift: "Great (+2) at Herbalism",
+		gift: "+2 bonus to Herbalism",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
@@ -364,7 +358,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Houndmaster",
-		gift: "Great (+2) at Hunting",
+		gift: "+2 bonus to Hunting",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
@@ -378,7 +372,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Housekarl",
-		gift: "Great (+2) at Diplomacy",
+		gift: "a Wolf spirit animal who helps to protect the household",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
@@ -404,7 +398,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Merchant",
-		gift: "Great (+2) at Merchant",
+		gift: "a Magpie spirit animal who guides you to wealth",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
@@ -417,7 +411,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Sailor",
-		gift: "Great (+2) at Sailing",
+		gift: "+2 bouns to Sailing",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
@@ -446,7 +440,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Skald",
-		gift: "Great (+2) at Poetry/Music",
+		gift: "+2 bonus to Skaldic Poetry",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
@@ -460,7 +454,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Wanderer",
-		gift: "Great (+2) at Wandering",
+		gift: "+2 bonus to Wandering",
 		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",

@@ -64,30 +64,18 @@ Every character begins with a **torch** & **3 trail rations**.
 - If your Guard is **1 - 3**, gain a free piece of armour
 - If your Guard is **4 - 6**, gain a free d6 weapon
 
-## 5. Skills
-
-Skills are chosen from the [Skill List](/rules/skills#skill-list).
-
-- Gain a +2 bonus against any skill
-- Gain a +1 bonus against 2 other skills
-- Gain a +0 bonus against 3 other skills
-
-Your bonus for every other skill is -1.
-
-## 6. Gift
+## 5. Gift
 
 Choose one of the following options:
 
-- You have a personal connection with a spirit animal of your choice
+- Gain a +2 bonus with any [Skill](/rules/skills#skill-list)
 - You know a random [Galdr Spell](/rules/magic/galdr#spell-list)
-- Dwarf ancestry:
-    - _you can echolocate by the sounds of tools_
-    - _you have a broken [artifact](/rules/magic/dwarven-artifacts/) & know how
-      to fix it_
+- Dwarf ancestry - you can echolocate by the sounds of tools
 - Elf ancestry - you can communicate with plants & animals
 - Jötunn ancestry - you can [prophesy](/rules/magic/seiðr#prophecy) the future
+- You have a spirit animal you share a deep connection with
 
-## 7. Twist of Fate (Optional)
+## 6. Twist of Fate (Optional)
 
 If your highest Ability score is 10 or less, you may roll 1d10 on the table
 below.  
@@ -116,7 +104,7 @@ Otherwise, roll 1d20.
 | 19  | your clan has chosen you as the next human sacrifice                            |
 | 20  | a Valkyrie has marked you for a glorious death, and is actively pursuing you    |
 
-## 8. Finishing Touches (Optional)
+## 7. Finishing Touches (Optional)
 
 Write down a short description of your character.  
 Consider things like:

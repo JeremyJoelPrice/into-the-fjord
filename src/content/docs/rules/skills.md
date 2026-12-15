@@ -8,20 +8,15 @@ title: Skills
 
 ## Skill List
 
-| Skill               | Description                                                                              |
-| ------------------- | ---------------------------------------------------------------------------------------- |
-| Acrobatics          | dodging & tumbling safely                                                                |
-| Animal Kinship      | deal with wild animals, connect to your spirit animal,<br />control your lycanthropy     |
-| Diplomacy           | persuade crowds of people, create rapport with the high & mighty,<br />command followers |
-| Dwarf-craft         | alter & create [Dwarven Artifacts](/rules/magic/dwarven-artifacts)                       |
-| Herbalism           | create potent mixtures & gather rare ingredients                                         |
-| Hunting             | follow tracks, find food, move stealthily                                                |
-| Language & Literacy | speak and read foreign languages, secret codes, and forbidden texts                      |
-| Lockpicking         | pick locks & interact with advanced mechanisms                                           |
-| Merchant            | find a seller of something obscure, haggle for better prices                             |
-| Poetry & Music      | humiliate someone in a verbal battle, entertain a crowd, highly praise                   |
-| Sailing             | control a ship during battles & dangerous voyages                                        |
-| Wandering           | travel well and provide for yourself in the wilderness                                   |
+| Skill               | Description                                                                  |
+| ------------------- | ---------------------------------------------------------------------------- |
+| Animal Kinship      | deal with wild animals, manifest your spirit animal,<br />master lycanthropy |
+| Engineering         | pick locks, build defensivse structures, sabotage dwarven mechanisms         |
+| Herbalism           | heal, create potent mixtures, manipulate pheremones                          |
+| Hunting             | follow tracks, set traps, camouflage                                         |
+| Sailing             | outmanoeuvre enemy ships/creatures, weaponise your ship in battle            |
+| Skaldic Poetry      | spout lore, cite the law, decipher ancient texts and answer riddles          |
+| Wandering           | travel well and provide for yourself in the wilderness                       |
 
 ## Bonus
 

@@ -4,7 +4,7 @@ title: Backgrounds
 
 ## Drengr (Warrior)
 
-Suggested Gift: Great (+2) at Poetry & Music
+Suggested Gift: a Bear spirit animal for strength & fury
 
 - common clothes (_weightless_)
 - axe (d8)
@@ -15,7 +15,7 @@ Suggested Gift: Great (+2) at Poetry & Music
 
 ## Exile
 
-Suggested Gift: Great (+2) at Animal Handling
+Suggested Gift: +2 bonus to Animal Kinship
 
 - Poor (-1) reputation
 - ragged clothes (_weightless_)
@@ -26,7 +26,7 @@ Suggested Gift: Great (+2) at Animal Handling
 
 ## Herbalist
 
-Suggested Gift: Great (+2) at Herbalism
+Suggested Gift: +2 bonus to Herbalism
 
 - common clothes (_weightless_)
 - bedding (_bulky_)
@@ -36,7 +36,7 @@ Suggested Gift: Great (+2) at Herbalism
 
 ## Houndmaster
 
-Suggested Gift: Great (+2) at Hunting
+Suggested Gift: +2 bonus to Hunting
 
 - common clothes (_weightless_)
 - bow (d6) (_bulky_)
@@ -48,7 +48,7 @@ Suggested Gift: Great (+2) at Hunting
 
 ## Housekarl
 
-Suggested Gift: Great (+2) at Poetry & Music
+Suggested Gift: a Wolf spirit animal who helps to protect the household
 
 - common clothes (_weightless_)
 - armring
@@ -70,10 +70,10 @@ Feeble but loyal thrall (5 gear slots)
 
 ## Merchant
 
-Suggested Gift: Great (+2) at Mercantile
+Suggested Gift: a Magpie spirit animal who guides you to wealth
 
 - common clothes (_weightless_)
-- galdr scroll of a [random spell](/rules/magic/galdr#spell-list)
+- scroll of a [random Galdr spell](/rules/magic/galdr#spell-list)
 - lens
 - pack mule
 - scales & weights
@@ -81,7 +81,7 @@ Suggested Gift: Great (+2) at Mercantile
 
 ## Sailor
 
-Suggested Gift: Great (+2) at Sailing
+Suggested Gift: +2 bonus to Sailing
 
 - common clothes (_weightless_)
 - axe (d8)
@@ -106,7 +106,7 @@ Suggested Gift: [Prophecy](/rules/magic/seiðr#prophecy)
 
 ## Skald
 
-Suggested Gift: Great (+2) at Poetry & Music
+Suggested Gift: +2 bonus to Skaldic Poetry
 
 - common clothes (_weightless_)
 - axe (d8)
@@ -118,7 +118,7 @@ Suggested Gift: Great (+2) at Poetry & Music
 
 ## Wanderer
 
-Suggested Gift: Great (+2) at Wayfinding
+Suggested Gift: +2 bonus to Wandering
 
 - common clothes (_weightless_)
 - axe (d8)
