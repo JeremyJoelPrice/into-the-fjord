@@ -32,10 +32,21 @@ title: Skills
 |  +1   |   72%   |   Good   |
 |  +0   |   58%   |   Fair   |
 |  -1   |   42%   | Mediocre |
-|  -2   |   28%   |   Poor   |
-|  -3   |   17%   | Terrible |
 
-Skills start at -1 be default (see [Character Creation](/character-creation/how-to-create-a-character#5-skills))
+## Improving
+
+Your bonus can improve if you train with a master.  
+This takes [Downtime](/rules/downtime/) and typically costs silver.
+
+
+| bonus | cost to improve |     time to improve |
+| :---: | :-------------: | :-----------------: |
+|    +0 |            50sp |    1 Short Downtime |
+|    +1 |           100sp | 2 Short Downtimes\* |
+|    +2 |           200sp |     1 Long Downtime |
+|    +3 |           400sp |  2 Long Downtimes\* |
+
+\**non-consecutive*
 
 ## Advice for The Guide: Beyond Skills
 
