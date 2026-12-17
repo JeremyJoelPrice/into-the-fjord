@@ -20,26 +20,15 @@ title: Skills
 
 ## Bonus
 
-| bonus | success | quality  |
-| :---: | :-----: | :------: |
-|  +3   |   92%   |  Superb  |
-|  +2   |   83%   |  Great   |
-|  +1   |   72%   |   Good   |
-|  +0   |   58%   |   Fair   |
-|  -1   |   42%   | Mediocre |
+| bonus | success | quality  | cost to improve |                         time to improve |
+| :---: | :-----: | :------: | :-------------: | :-------------------------------------: |
+|  +3   |   92%   |  Superb  |           400sp |  2 Long Downtimes\*                     |
+|  +2   |   83%   |  Great   |           200sp |     1 Long Downtime                     |
+|  +1   |   72%   |   Good   |           100sp | 2 Short Downtimes\*                     |
+|  +0   |   58%   |   Fair   |            50sp |    1 [Short Downtime](/rules/downtime/) |
+|  -1   |   42%   | Mediocre |               - |                                       - |
 
-## Improving
-
-Your bonus can improve if you train with a master.  
-This takes [Downtime](/rules/downtime/) and typically costs silver.
-
-
-| bonus | cost to improve |     time to improve |
-| :---: | :-------------: | :-----------------: |
-|    +0 |            50sp |    1 Short Downtime |
-|    +1 |           100sp | 2 Short Downtimes\* |
-|    +2 |           200sp |     1 Long Downtime |
-|    +3 |           400sp |  2 Long Downtimes\* |
+Your bonus can improve (by 1 at at time) if you train with a master.
 
 \**non-consecutive*
 
