@@ -140,8 +140,8 @@ export default defineConfig({
 							slug: "setting/introduction"
 						},
 						{
-							label: "Norse Religion",
-							slug: "setting/norse-religion"
+							label: "Religion",
+							slug: "setting/religion"
 						},
 						{
 							label: "Law Enforcement",
