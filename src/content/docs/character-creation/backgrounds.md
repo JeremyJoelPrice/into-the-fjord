@@ -4,7 +4,7 @@ title: Backgrounds
 
 ## Drengr (Warrior)
 
-Suggested Gift: a Bear spirit animal for strength & fury
+Suggested Gift: knows a random [Galdr spell](/rules/magic/galdr#spell-list)
 
 - common clothes (_weightless_)
 - axe (d8)
@@ -48,7 +48,7 @@ Suggested Gift: +2 bonus to Hunting
 
 ## Housekarl
 
-Suggested Gift: a Wolf spirit animal who helps to protect the household
+Suggested Gift: a Wolf spirit animal, to help protect the household
 
 - common clothes (_weightless_)
 - armring
@@ -70,7 +70,7 @@ Feeble but loyal thrall (5 gear slots)
 
 ## Merchant
 
-Suggested Gift: a Magpie spirit animal who guides you to wealth
+Suggested Gift: a Magpie spirit animal who guides you to valuables
 
 - common clothes (_weightless_)
 - scroll of a [random Galdr spell](/rules/magic/galdr#spell-list)
@@ -93,7 +93,7 @@ Suggested Gift: +2 bonus to Sailing
 
 ## Seiðkona
 
-Suggested Gift: [Prophecy](/rules/magic/seiðr#prophecy)
+Suggested Gift: Jötunn ancestry - you have the gift of [Prophecy](/rules/magic/seiðr#prophecy)
 
 - priestess robes with catskin gloves (_weightless_)
 - catalogue of runes

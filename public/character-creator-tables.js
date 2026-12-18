@@ -425,7 +425,7 @@ export const backgrounds = [
 	},
 	{
 		name: "Seiðkona",
-		gift: "Prophecy",
+		gift: "Jötunn ancestry - you have the gift of Prophecy",
 		reputation: "Fair (+0)",
 		gear: [
 			"priestess robes with catskin gloves (weightless)",
@@ -493,4 +493,15 @@ export const twists = [
 	"you are illiterate & unable to learn a second language",
 	"your clan has chosen you as the next human sacrifice",
 	"a Valkyrie has marked you for a glorious death, and is actively pursuing you"
+];
+
+export const spiritAnimals = [
+	"a Wolf spirit animal, to help protect the household",
+	"a Magpie spirit animal, who guides you to valuables"
+];
+
+export const ancestries = [
+	"Dwarf ancestry - you can echolocate by the sounds of tools",
+	"Elf ancestry - you can communicate with plants & animals",
+	"Jötunn ancestry - you have the gift of Prophecy"
 ];

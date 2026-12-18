@@ -1,4 +1,5 @@
 import {
+	ancestries,
 	backgrounds,
 	characterisation,
 	d6Weapons,
@@ -6,6 +7,7 @@ import {
 	galdrSpells,
 	maleNames,
 	skills,
+	spiritAnimals,
 	twists
 } from "./character-creator-tables.js";
 
@@ -91,13 +93,13 @@ class CharacterGenerator extends HTMLElement {
 		const generateGift = () => {
 			const gift = chooseFrom([
 				"skill",
-				"companion",
-				"prophecy",
-				"staves"
+				"spirit animal",
+				"ancestry",
+				"galdr spell"
 			]);
 			switch (gift) {
 				case "skill":
-					return `Great (+2) at ${chooseFrom(skills)}`;
+					return `+2 bonus to ${chooseFrom(skills)}`;
 				case "companion":
 					return chooseFrom([
 						"intelligent raven",
@@ -105,12 +107,12 @@ class CharacterGenerator extends HTMLElement {
 						"tracking hound",
 						"loyal wolf"
 					]);
-				case "prophecy":
-					return "prophecy";
-				case "staves":
-					return `scroll of ${chooseFrom(
-						galdrSpells
-					)} & scroll of ${chooseFrom(galdrSpells)}`;
+				case "spirit animal":
+					return chooseFrom(spiritAnimals);
+				case "galdr spell":
+					return `know spell: ${chooseFrom(galdrSpells)}`;
+				case "ancestry":
+					return chooseFrom(ancestries);
 			}
 		};
 
