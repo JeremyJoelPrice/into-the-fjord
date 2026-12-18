@@ -16,9 +16,9 @@ title: Rolling Skills
 |  +0   |   Fair   |           100sp |    1 [Short Downtime](/rules/downtime/) |
 |  -1   | Mediocre |               - |                                       - |
 
-Your bonus can improve (by 1 at at time) if you train with a master.
-
 \**non-consecutive*
+
+Your bonus can improve (by 1 at at time) if you train with a master.
 
 ### Advice for The Guide
 
