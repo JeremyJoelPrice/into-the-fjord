@@ -78,7 +78,11 @@ export default defineConfig({
 							label: "Resting & Healing",
 							slug: "rules/resting-and-healing"
 						},
-						{ label: "Skills", slug: "rules/skills" },
+						{ label: "Skills", items: [
+							{ label: "Skill List", slug: "rules/skills/skill-list" },
+							{ label: "Rolling Skills", slug: "rules/skills/skill-rolls" },
+
+						] },
 						{
 							label: "Fighting",
 							items: [
