@@ -462,7 +462,7 @@ export const backgrounds = [
 export const d6Weapons = ["cudgel", "seax", "staff", "bow"];
 
 export const twists = [
-	"you know a random [Galdr Spell](/rules/magic/galdr#spell-list)",
+	"you know a random Galdr Spell",
 	"you can breathe underwater & talk to fish",
 	"your famous ancestor gives you a great reputation",
 	"you have an intelligent animal companion",
@@ -476,7 +476,7 @@ export const twists = [
 	"you're an exile with a poor reputation",
 	"you're a werewolf",
 	"you're in bad debt to someone powerful",
-	"you have incurable [flesh-sickness](/rules/disease/#flesh-sickness)",
+	"you have incurable flesh-sickness",
 	"you have a large crab claw for a hand (works like a shield, but people hate it)",
 	"you have bark-like skin (brittle, flammable & ugly)",
 	"you are illiterate & unable to learn a second language",
