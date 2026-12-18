@@ -8,7 +8,7 @@ The **Jötnar** (sing. **Jötunn**) are a rival family, said to spread **chaos**
 
 The **Vanir** family are friends of the Aesir, said to remain neutral and focused on **nature**.
 
-### The Gods
+## The Gods
 
 **Odin** - a god for the upper class. Wise, bloodthirsty, and ambitious.  
 He decides the outcomes of battles, and recruits slain warriors for his army.
@@ -32,7 +32,7 @@ She knows the future and the wise listen.
 The gods are actively worshipped, with lavish sacrifices offered for pleas of help.  
 It's rare to meet them when they're not in disguise.
 
-### The Jötnar
+## The Jötnar
 
 **Loki** - a liar, a coward, and a troublemaker.  
 Though he is Odin's blood-brother, at Ragnarök he will betray the gods.
@@ -51,15 +51,7 @@ He is a son of Loki, and the reason Odin is raising an army.
 **Jötunheim** - the "home of the Jötnar" is a euphamism for any place  
 so chaotic, wild, or dangerous, that only the Jöntar find it pleasant.
 
----
-
-**What They're Up To:**  
-Some Jötnar deeply studied dark & chaotic **seiðr magic**.  
-They reshaped their bodies into **horrors**,  
-and flooded the world with **monsters**.  
-Christians call them **demons**.
-
-### The Vanir
+## The Vanir
 
 **Njörðr** - he is associated with seafaring, fishing, and prosperity.  
 Father to Freyr & Freyja, and protector of elves.
@@ -73,14 +65,14 @@ Father to Freyr & Freyja, and protector of elves.
 The Vanir reside in and protect an idyllic woodland called **Vanaheim**,  
 Njörðr personally protects the area called **Alfheim** (Elf-home).
 
-### Other Important Beings
+## Other Important Beings
 
 **Valkyries** - shape-shifting shieldmaidens who bring slain warriors to Odin.
 
 **The Norns** - mysterious beings who carve the  
 fates of all into the bark of Yggdrasil.
 
-### Christianity
+## Christianity
 
 This new religion is spreading throughout the land.  
 They worship a single **God**, and His incarnation **Christ**.  
