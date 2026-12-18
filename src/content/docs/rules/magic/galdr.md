@@ -13,7 +13,7 @@ as opposed to the shameful practice of [Seiðr](/rules/magic/seiðr).
 
 Roll 2d6, taking one die as the 10s column.
 
-| d66 | Spell Name          | Description                                                                                                                                              |
+| d66 | spell               | description                                                                                                                                              |
 | --- | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 11  | Barricade           | A straight line you draw can only be willingly crossed on a successful Will roll, or by invitation. Lasts until you leave or the line is broken.         |
 | 12  | Call Creature       | Calls forth an animal native to the place you’re in. It’s neutral or friendly at first.                                                                  |
