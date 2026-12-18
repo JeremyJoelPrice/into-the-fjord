@@ -59,7 +59,7 @@ class CharacterGenerator extends HTMLElement {
 		// character info for copying
 		let copyableCharacter = {};
 
-		// helper fucntions
+		// helper functions
 		const d6 = () => {
 			return Math.floor(Math.random() * 6) + 1;
 		};
@@ -217,10 +217,6 @@ class CharacterGenerator extends HTMLElement {
 				limit = 10;
 			}
 			character.twist = chooseFrom(twists, limit);
-			if (character.twist.includes("Poor (-1)"))
-				character.reputation = "Poor (-1)";
-			if (character.twist.includes("Great (+3)"))
-				character.reputation = "Great (+3)";
 			character.armour =
 				(gear.includes("shield") ? 1 : 0) +
 				(gear.includes("helmet") ? 1 : 0) +
