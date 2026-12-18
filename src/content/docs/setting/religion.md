@@ -48,7 +48,7 @@ He is a son of Loki, and the reason Odin is raising an army.
 
 ---
 
-**Jötunheimr** - the "home of the Jötnar" is a euphamism for any place  
+**Jötunheim** - the "home of the Jötnar" is a euphamism for any place  
 so chaotic, wild, or dangerous, that only the Jöntar find it pleasant.
 
 ---
