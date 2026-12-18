@@ -322,7 +322,6 @@ export const backgrounds = [
 	{
 		name: "Drengr",
 		gift: "a Bear spirit animal for strength & fury",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"axe (d8)",
@@ -335,7 +334,6 @@ export const backgrounds = [
 	{
 		name: "Exile",
 		gift: "+2 bonus to Animal Kinship",
-		reputation: "Poor (-1)",
 		gear: [
 			"ragged clothes (weightless)",
 			"axe (d8)",
@@ -347,7 +345,6 @@ export const backgrounds = [
 	{
 		name: "Herbalist",
 		gift: "+2 bonus to Herbalism",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"bedding",
@@ -359,7 +356,6 @@ export const backgrounds = [
 	{
 		name: "Houndmaster",
 		gift: "+2 bonus to Hunting",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"bow (d6) (bulky)",
@@ -373,7 +369,6 @@ export const backgrounds = [
 	{
 		name: "Housekarl",
 		gift: "a Wolf spirit animal who helps to protect the household",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"armring",
@@ -387,7 +382,6 @@ export const backgrounds = [
 	{
 		name: "Jarl",
 		gift: "Feeble but loyal thrall (5 gear slots)",
-		reputation: "Good (+1)",
 		gear: [
 			"noble clothes (weightless)",
 			"grooming kit",
@@ -399,7 +393,6 @@ export const backgrounds = [
 	{
 		name: "Merchant",
 		gift: "a Magpie spirit animal who guides you to wealth",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"galdr scroll of a [random spell](/rules/magic/galdr#spell-list)",
@@ -412,7 +405,6 @@ export const backgrounds = [
 	{
 		name: "Sailor",
 		gift: "+2 bouns to Sailing",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"axe (d8)",
@@ -426,7 +418,6 @@ export const backgrounds = [
 	{
 		name: "Seiðkona",
 		gift: "Jötunn ancestry - you have the gift of Prophecy",
-		reputation: "Fair (+0)",
 		gear: [
 			"priestess robes with catskin gloves (weightless)",
 			"catalogue of runes",
@@ -441,7 +432,6 @@ export const backgrounds = [
 	{
 		name: "Skald",
 		gift: "+2 bonus to Skaldic Poetry",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"axe (d8)",
@@ -455,7 +445,6 @@ export const backgrounds = [
 	{
 		name: "Wanderer",
 		gift: "+2 bonus to Wandering",
-		reputation: "Fair (+0)",
 		gear: [
 			"common clothes (weightless)",
 			"axe (d8)",

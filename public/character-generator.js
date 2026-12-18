@@ -118,7 +118,7 @@ class CharacterGenerator extends HTMLElement {
 
 		const generateGear = ({ guard }) => {
 			const defaultGear = ["trail ration x3", "1 torch"];
-			let { name: kit, gift, reputation, gear } = chooseFrom(backgrounds);
+			let { name: kit, gift, gear } = chooseFrom(backgrounds);
 			gear = [...defaultGear, ...gear];
 
 			let freebie;
@@ -134,7 +134,7 @@ class CharacterGenerator extends HTMLElement {
 
 			if (Math.random() < 0.3) gift = generateGift();
 
-			return { kit, gift, reputation, gear };
+			return { kit, gift, gear };
 		};
 
 		const generateDescription = () => {
@@ -155,7 +155,8 @@ class CharacterGenerator extends HTMLElement {
 
 			lines.push(c.name);
 			lines.push("");
-			lines.push(`${c.kit} with a ${c.reputation} reputation`);
+			lines.push(`${c.kit}`);
+			lines.push("");
 			lines.push(c.description.join(newline));
 			lines.push("");
 			lines.push(`Might ${c.might} • Grace ${c.grace} • Will ${c.will}`);
@@ -205,10 +206,9 @@ class CharacterGenerator extends HTMLElement {
 						: `${coinageWeight} slots`
 			})`;
 
-			const { kit, gift, reputation, gear } = generateGear(character);
+			const { kit, gift, gear } = generateGear(character);
 			character.kit = kit;
 			character.gear = gear;
-			character.reputation = reputation;
 			character.gift = gift;
 			let limit;
 			if (
@@ -239,7 +239,6 @@ class CharacterGenerator extends HTMLElement {
 			name,
 			description,
 			kit,
-			reputation,
 			might,
 			grace,
 			will,
@@ -252,7 +251,7 @@ class CharacterGenerator extends HTMLElement {
 		}) => {
 			const html = `
 				<h5>${name}</h5>
-				<p><b>${kit}</b> with a <b>${reputation}</b> reputation</p>
+				<p><b>${kit}</b></p>
 				<p>${description.join("<br />")}</p>
 				
 				<table class="table-border">
